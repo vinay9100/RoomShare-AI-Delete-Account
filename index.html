@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Delete Your Roomshare AI Account</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #eef0f4;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 620px;
+      background: #ffffff;
+      padding: 45px 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+      text-align: center;
+    }
+
+    h1 {
+      color: #2f63e0;
+      font-size: 52px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .subtitle {
+      color: #5f6b7a;
+      font-size: 18px;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    form {
+      margin-top: 10px;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      border: 1px solid #d3d9e3;
+      border-radius: 14px;
+      font-size: 18px;
+      outline: none;
+      background: #ffffff;
+      color: #333;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #2f63e0;
+      box-shadow: 0 0 0 3px rgba(47, 99, 224, 0.12);
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    button {
+      width: 100%;
+      padding: 17px;
+      border: none;
+      border-radius: 14px;
+      background: #f44336;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background: #d9362b;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 30px 20px;
+      }
+
+      h1 {
+        font-size: 36px;
+      }
+
+      .subtitle {
+        font-size: 16px;
+      }
+
+      input,
+      textarea,
+      button {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Delete Your Roomshare AI Account</h1>
+    <p class="subtitle">
+      We're sorry to see you go. Please submit this form to request
+      permanent deletion of your account.
+    </p>
+
+    <form>
+      <input type="text" placeholder="Enter your full name" required />
+      <input type="email" placeholder="Enter your registered email" required />
+      <input type="tel" placeholder="Registered phone number" required />
+      <textarea placeholder="Reason for leaving (optional)"></textarea>
+      <button type="submit">Delete My Account</button>
+    </form>
+  </div>
+</body>
+</html>
